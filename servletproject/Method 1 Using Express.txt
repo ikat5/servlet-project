@@ -1,0 +1,9 @@
+teacher list:,Mohammad Shahidur Rahman, PhD,teacher code 3310,Md Masum teacher code 3311,
+Dr Mohammad Reza Selim teacher code 3312,Dr. Sadia Sultana  teacher code 3313, Md. Eamin Rahman teacher code 3314,A.K.M. Fakhrul Hossain teacher code 3315,Md. Mehedi Hasan teacher code 3316
+
+admin list:Mohammad Shahidur Rahman, ,admin code admin10,Md Masum teacher code admin11,
+Dr Mohammad Reza Selim admin code admin12,Dr. Sadia Sultana  admin code admin13
+
+
+
+
